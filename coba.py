@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 # Definisi fungsi
 def f(x):
-    return x**3 + 2*x**2 - 5*x + 3
+    return 2*x**2 - 5*x + 3
 
 # Titik yang ingin dihitung gradiennya
 x0 = 2
